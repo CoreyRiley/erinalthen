@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erin Althen, music educator</title>
+<meta name="description" content="Erin Althen is a Syracuse, NY music educator, guest conductor and clinician known for student leadership, character education in music and building ensemble cultures of joy. 2027 New York State Teacher of the Year finalist and two-time GRAMMY Music Educator Award semifinalist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1f24);--ink:light-dark(#14242a,#eef4f3);--soft:light-dark(#4a5d63,#b6c8c9);
+--deep:#0e3b43;--deep2:#12505a;--on:#f4fbfa;--acc:#ff7a59;--acc-ink:light-dark(#c2411f,#ff9b80);
+--card:light-dark(#f1f7f6,#11303a);--line:light-dark(#d6e4e3,#22464f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:21px;font-weight:500}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--acc-ink)}
+img{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.dark{background:var(--deep);color:var(--on)}.dark a{color:#ffb49f}.dark .soft{color:#bcd6d6}
+.soft{color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--on);padding:10px max(5vw,16px);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Fraunces,serif;font-size:20px;font-weight:600;margin-right:auto}
+nav .scroll{display:flex;gap:18px;overflow-x:auto}
+nav a{color:var(--on);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.btn{display:inline-block;background:var(--acc);color:#1b0d08;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer;min-height:44px}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:#d7ecea;max-width:34ch}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.kicker{font-size:16px;color:#ffb49f;font-weight:600;margin-bottom:10px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-height:300px}}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.awards div{background:var(--bg);padding:20px}
+.awards strong{display:block;font-family:Fraunces,serif;font-size:21px;font-weight:600;line-height:1.2;margin-bottom:6px}
+.awards span{color:var(--soft);font-size:15px}
+.awards .top{background:var(--acc);color:#1b0d08}.awards .top span,.awards .top a{color:#3a170c}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:0;font-family:Fraunces,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.3;font-weight:500}
+blockquote cite{display:block;font:500 15px Inter,sans-serif;margin-top:14px;font-style:normal}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.card{background:var(--card);border-radius:14px;padding:22px}
+.card p{margin:0;font-size:16px}
+.dark .card{background:var(--deep2)}
+ul.topics{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 28px}
+ul.topics li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:500}
+ul.topics li small{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.quotes figure{margin:0;background:var(--card);border-radius:14px;padding:24px}
+.quotes p{font-family:Fraunces,serif;font-size:19px;line-height:1.4;margin:0 0 12px}
+.quotes figcaption{font-size:15px;color:var(--soft)}
+.news{list-style:none;padding:0;margin:0;columns:2 320px;column-gap:40px}
+.news li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--line)}
+.news a{font-weight:600;text-decoration:none}.news a:hover{text-decoration:underline}
+.news span{display:block;font-size:15px;color:var(--soft)}
+form{display:grid;gap:14px;max-width:640px}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #7fa3a5;background:#fff;color:#14242a;min-height:44px}
+textarea{min-height:120px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:560px){.fr{grid-template-columns:minmax(0,1fr)}}
+#done{display:none;background:var(--deep2);padding:16px;border-radius:10px}
+footer{background:#08262c;color:#bcd6d6;font-size:15px}
+.note{font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+  <b>Erin Althen</b>
+  <div class="scroll">
+    <a href="#about">About</a><a href="#leadership">Leadership</a><a href="#topics">Topics</a><a href="#conducting">Conducting</a><a href="#praise">Praise</a><a href="#news">News</a><a href="#book">Book Erin</a>
+  </div>
+</nav>
+
+<header class="band dark">
+  <div class="in hero">
+    <div>
+      <div class="kicker">Music educator, guest conductor and clinician</div>
+      <h1>Erin Althen</h1>
+      <p class="lead">Director of Bands at Westhill High School in Syracuse, New York, and a teacher of student leadership, character and joy through music.</p>
+      <p class="soft">2027 New York State Teacher of the Year finalist. Two-time GRAMMY Music Educator Award semifinalist.</p>
+      <div class="row"><a class="btn" href="#book">Book Erin</a><a class="btn ghost" href="#topics">Workshop topics</a></div>
+    </div>
+    <svg class="art" viewBox="0 0 520 440" role="img" aria-label="A conductor's baton sweeping light across a music staff">
+      <defs>
+        <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb49f"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+        <linearGradient id="stand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d6772"/><stop offset="1" stop-color="#0b3138"/></linearGradient>
+      </defs>
+      <circle cx="300" cy="170" r="150" fill="#12505a"/>
+      <circle cx="300" cy="170" r="104" fill="#176270"/>
+      <g fill="none" stroke="#2f8794" stroke-width="2">
+        <path d="M40 300 C150 250 300 250 500 210"/><path d="M40 314 C150 264 300 264 500 224"/><path d="M40 328 C150 278 300 278 500 238"/><path d="M40 342 C150 292 300 292 500 252"/><path d="M40 356 C150 306 300 306 500 266"/>
+      </g>
+      <g fill="#f4fbfa">
+        <ellipse cx="128" cy="300" rx="11" ry="8" transform="rotate(-20 128 300)"/><rect x="137" y="252" width="3" height="46"/>
+        <ellipse cx="212" cy="276" rx="11" ry="8" transform="rotate(-20 212 276)"/><rect x="221" y="228" width="3" height="46"/>
+        <ellipse cx="258" cy="290" rx="11" ry="8" transform="rotate(-20 258 290)"/><rect x="267" y="232" width="3" height="56"/>
+        <path d="M223 228 L270 232 L270 242 L223 238Z"/>
+        <ellipse cx="350" cy="258" rx="11" ry="8" transform="rotate(-20 350 258)"/><rect x="359" y="206" width="3" height="50"/>
+      </g>
+      <path d="M150 120 C230 40 380 40 450 120" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+      <path d="M170 140 C240 80 360 80 425 140" fill="none" stroke="#ffb49f" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+      <g transform="rotate(-38 330 150)">
+        <rect x="200" y="146" width="210" height="6" rx="3" fill="#fdf6ef"/>
+        <rect x="378" y="140" width="46" height="18" rx="9" fill="#c98f5a"/>
+        <rect x="378" y="140" width="46" height="6" rx="3" fill="#e2b183"/>
+      </g>
+      <g fill="#ffd2c4"><circle cx="150" cy="120" r="5"/><circle cx="118" cy="96" r="3"/><circle cx="176" cy="78" r="2.5"/><circle cx="132" cy="150" r="2"/></g>
+      <path d="M210 360 h180 l-20 40 h-140z" fill="url(#stand)"/>
+      <rect x="296" y="398" width="8" height="34" fill="#0b3138"/>
+      <ellipse cx="300" cy="434" rx="60" ry="6" fill="#082a30"/>
+    </svg>
+  </div>
+</header>
+
+<section class="band" aria-labelledby="h-awards">
+  <div class="in">
+    <h2 id="h-awards">Honors and recognition</h2>
+    <div class="awards" id="awards"></div>
+  </div>
+</section>
+
+<section class="band" id="about" style="background:var(--card)">
+  <div class="in two">
+    <div>
+      <h2>A teacher who leads with joy</h2>
+      <p>Erin Althen is an educator, mentor and advocate who helps students grow through music. In her 23rd year with the Westhill Central School District in Syracuse, New York, she is Director of Bands and Chair of the Fine Arts Department at Westhill High School. She conducts the Wind Ensemble, Pit Orchestra and Pep Band, advises the Tri-M Music Honor Society, and leads the Westhill Musical Leadership and Performance Academies.</p>
+      <p>Beyond Westhill, Erin is the founder and co-conductor of the Syracuse Youth Wind Symphony, co-founder of the CNY Music Teacher Mentoring Program, and co-author of <i>The Sight Reading Book</i>, a 21-volume series from Happy Jack Music. She guest conducts honor ensembles and presents professional development at county, state and national events, including The Midwest Clinic. She is a flutist and piccoloist, keeps a private studio, and has hosted 23 student teachers from Syracuse University, Ithaca College and SUNY Potsdam.</p>
+      <p>A proud Syracuse University alumna (Bachelor of Music Education with Performance Honors, 2003, and Master of Music Education, 2004), Erin lives in Central New York with her husband, two daughters, a horse and rescue kittens.</p>
+    </div>
+    <div>
+      <blockquote>“By teaching music as an act of joy, love, and service, I empower my students to not only find their own voices but to use those voices to change the world.”<cite>Erin Althen, teaching philosophy</cite></blockquote>
+      <p style="margin-top:24px">Erin connects deeply with each student-musician she teaches. Her mission is to guide students toward their most fulfilled, authentic and light-filled selves, through connections that reach well past the band room.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="leadership">
+  <div class="in">
+    <h2>Student leadership and character, built through music</h2>
+    <p class="soft">Erin's rehearsals are training grounds for students' futures: they learn to breathe together, take risks, welcome others, and serve their community through music making.</p>
+    <div class="grid" id="lead" style="margin-top:28px"></div>
+  </div>
+</section>
+
+<section class="band" id="topics">
+  <div class="in">
+    <h2>Workshop and clinic topics</h2>
+    <p class="soft">Erin presents at The Midwest Clinic, all-state conferences, universities and professional development days. Sessions can be shaped for teachers, student leaders or pre-service educators.</p>
+    <ul class="topics" id="topiclist" style="margin-top:20px"></ul>
+  </div>
+</section>
+
+<section class="band" id="conducting" style="background:var(--card)">
+  <div class="in two">
+    <div>
+      <h2>Guest conducting</h2>
+      <p>Erin guest conducts high school and middle school honor bands at Area All-State, All-County and regional honor ensemble festivals across New York State.</p>
+      <p><a class="btn" href="#book">Invite Erin to conduct</a></p>
+    </div>
+    <div class="grid" id="gigs"></div>
+  </div>
+</section>
+
+<section class="band" id="praise">
+  <div class="in">
+    <h2>What colleagues, families and students say</h2>
+    <div class="quotes" id="quotes" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<section class="band" id="news" style="background:var(--card)">
+  <div class="in">
+    <h2>In the news</h2>
+    <ul class="news" id="newslist"></ul>
+  </div>
+</section>
+
+<section class="band" id="yoga">
+  <div class="in two">
+    <div>
+      <h2>Before the podium: Bella Shakti Yoga</h2>
+      <p>Before she became Director of Bands, Erin founded and ran Bella Shakti Yoga, teaching prenatal yoga in Liverpool and postpartum baby yoga in Manlius. She closed the studio to give her full attention to the Westhill bands.</p>
+      <p>That work still shapes her teaching today, in her sessions on musicians' and educators' health and wellness, and in the calm, breath-centered way she builds an ensemble.</p>
+    </div>
+    <svg class="art" viewBox="0 0 400 220" role="img" aria-label="A lotus flower over a calm line" style="max-height:220px">
+      <path d="M20 190 H380" stroke="var(--line)" stroke-width="3"/>
+      <g fill="#ff7a59" opacity=".9"><path d="M200 60 C230 100 230 150 200 180 C170 150 170 100 200 60Z"/></g>
+      <g fill="#12505a"><path d="M200 180 C150 170 120 130 118 96 C160 100 190 140 200 180Z"/><path d="M200 180 C250 170 280 130 282 96 C240 100 210 140 200 180Z"/></g>
+      <g fill="#ffb49f"><path d="M200 180 C140 186 96 168 70 140 C120 130 170 150 200 180Z"/><path d="M200 180 C260 186 304 168 330 140 C280 130 230 150 200 180Z"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band dark" id="book">
+  <div class="in two">
+    <div>
+      <h2>Book Erin</h2>
+      <p>Erin is available for guest conducting, honor bands, clinics, keynotes and leadership or character education workshops for students and teachers.</p>
+      <p class="soft">Send a few details and Erin will reply about dates and fit.</p>
+    </div>
+    <form id="f" novalidate>
+      <div class="fr">
+        <label>Your name<input id="nm" name="name" autocomplete="name" required></label>
+        <label>Email<input id="em" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="fr">
+        <label>Organization or school<input id="org" name="org" autocomplete="organization"></label>
+        <label>Type of event<select id="kind" name="kind"><option>Guest conducting or honor band</option><option>Clinic or conference session</option><option>Student leadership workshop</option><option>Teacher professional development</option><option>Something else</option></select></label>
+      </div>
+      <label>Dates and location<input id="when" name="when"></label>
+      <label>Tell Erin about it<textarea id="msg" name="msg"></textarea></label>
+      <div><button class="btn" type="submit">Send request</button></div>
+      <p id="done" role="status">Thank you. This is a preview, so nothing was sent yet; the form will be connected before the site goes live.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <p>Erin Althen, Director of Bands, Westhill High School, Syracuse, New York.</p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const awards=[
+ {t:'2027 New York State Teacher of the Year Finalist',s:'One of three finalists statewide',u:'https://www.nysed.gov/news/2026/new-york-state-announces-2027-teacher-year',top:1},
+ {t:'GRAMMY Music Educator Award Semifinalist',s:'2025 and 2026, one of 25 nationally each year',u:'https://www.grammy.com/news/2026-music-educator-award-semifinalists-grammy-museum-recording-academy-2026-grammys/'},
+ {t:'CMA Foundation Music Teacher of Excellence',s:'2025, one of 30 honorees nationally',u:'https://cmamember.com/news/cma-proudly-reveals-its-2025-cma-foundation-music-teachers-of-excellence/'},
+ {t:'SAMMYs Music Educator of the Year',s:'2026, Syracuse Area Music Awards Hall of Fame'},
+ {t:'NYSBDA Band Director of the Year',s:'2024, New York State Band Directors Association'},
+ {t:'NFHS Outstanding Music Educator',s:'2021, New York State'}
+];
+document.getElementById('awards').innerHTML=awards.map(a=>`<div class="${a.top?'top':''}"><strong>${esc(a.t)}</strong><span>${esc(a.s)}${a.u?` · <a href="${esc(a.u)}">Announcement</a>`:''}</span></div>`).join('');
+
+const lead=[
+ ['Westhill Musical Leadership Academy','Founded in 2025 to give students real leadership roles in the band program and amplify student voices.'],
+ ['Tri-M Music Honor Society','Founded Westhill\'s chapter in 2017. Students lead service performances at nursing homes, the local hospital and the first day of school.'],
+ ['State honor band leadership sessions','Presents the annual leadership session for the New York State Band Directors Association middle and high school honor bands.'],
+ ['Mentoring the next teachers','Co-founded the CNY Music Teacher Mentoring Program and has hosted 23 student teachers.'],
+ ['Syracuse Youth Wind Symphony','Founded in 2023 so high-achieving students across Central New York could make music together in a culture of joy.'],
+ ['Advocacy','NYSSMA Zone 3 representative and advocate for music education at the State Capitol on Joe Sugar Day.']
+];
+document.getElementById('lead').innerHTML=lead.map(([h,p])=>`<div class="card"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const topics=[
+ ['Building an Ensemble Culture of Joy',''],
+ ['Teaching Leadership in a Culture of Joy','For directors and student leaders'],
+ ['Developing a Program Culture of Connection and Integrity','Creating the band family'],
+ ['Musicians\' and Educators\' Health and Wellness',''],
+ ['Powerful Partnerships','Building music-specific mentoring programs'],
+ ['Sherlock Holmes Had It Right','A guide to life as a conductor'],
+ ['The Future Music Educator\'s Checklist','A guide for pre-service teachers'],
+ ['Instrumental Music Literacy','Developing curriculum to strengthen your ensembles'],
+ ['Total Tone Transformation',''],
+ ['Grant Writing for Your Music Department',''],
+ ['Not Just Surviving, But Thriving','Life as a music teacher today']
+];
+document.getElementById('topiclist').innerHTML=topics.map(([t,s])=>`<li>${esc(t)}${s?`<small>${esc(s)}</small>`:''}</li>`).join('');
+
+const gigs=[
+ ['NYSSMA Zone 7 Area All-State','Symphonic Band, November 2024, Proctors, Schenectady'],
+ ['Area All-State, All-County and regional festivals','High school and middle school honor bands across New York'],
+ ['Syracuse Youth Wind Symphony','Founder and co-conductor since 2023']
+];
+document.getElementById('gigs').innerHTML=gigs.map(([h,p])=>`<div class="card"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const quotes=[
+ ['In my nearly 30 years in education as a teacher, building leader, and now Superintendent, I cannot think of anyone during my career more deserving of this recognition than Erin Althen.','Stephen R. Dunham, Superintendent, Westhill Central School District'],
+ ['Her energy, effort and enthusiasm are contagious, inspiring not only her students, but her colleagues and everyone that she interacts with.','Stephen R. Dunham, Superintendent, Westhill Central School District'],
+ ['Erin Althen embodies all that is great and hopeful in the teaching profession.','Daniel Dolan, Principal, Westhill High School'],
+ ['Simply put, Erin is a bright light in this world shining in such a way that does not outshine but encourages the light in others.','Corey Riley, Associate Director of Bands, Westhill High School'],
+ ['She is teaching them not only how to be better musicians but better humans that can positively contribute to society.','Parent of a Westhill musician'],
+ ['She saw potential in us before we saw it in ourselves.','Former student, Westhill High School Class of 2022']
+];
+document.getElementById('quotes').innerHTML=quotes.map(([q,w])=>`<figure><p>“${esc(q)}”</p><figcaption>${esc(w)}</figcaption></figure>`).join('');
+
+const news=[
+ ['Honor the Past, Love the Present, Dream the Future: A Conversation with Erin Althen','The Instrumentalist, August 2024','https://theinstrumentalist.com/uncategorized/honor-the-past-love-the-present-dream-the-future-a-conversation-with-erin-althen/'],
+ ['Moments That Matter','The Instrumentalist, August 2024','https://theinstrumentalist.com/august-september-2024/moments-that-matter/'],
+ ['New York State Announces 2027 Teacher of the Year','New York State Education Department, 2026','https://www.nysed.gov/news/2026/new-york-state-announces-2027-teacher-year'],
+ ['25 Semifinalists Announced for the 2026 Music Educator Award','GRAMMY.com, October 2025','https://www.grammy.com/news/2026-music-educator-award-semifinalists-grammy-museum-recording-academy-2026-grammys/'],
+ ['2025 Music Educator Award Semifinalists Announced','GRAMMY.com, October 2024','https://grammy.com/news/music-educator-award-2025-semifinalists-announced'],
+ ['CMA Reveals Its 2025 CMA Foundation Music Teachers of Excellence','Country Music Association, May 2025','https://cmamember.com/news/cma-proudly-reveals-its-2025-cma-foundation-music-teachers-of-excellence/'],
+ ['NEA Members Honored as Music Teachers of Excellence','NEA Today, May 2025','https://www.nea.org/nea-today/all-news-articles/nea-members-honored-music-teachers-excellence'],
+ ['SU alum Erin Althen to earn SAMMYs educator accolade, hall of fame induction','The Daily Orange, March 2026','https://dailyorange.com/2026/03/su-alum-erin-althen-sammys/'],
+ ['SAMMYs name Westhill teacher Music Educator of the Year','Eagle News','https://www.eaglenewsonline.com/press_observer/sammys-name-westhill-teacher-music-educator-of-the-year/article_223f36e8-a649-4d6f-b6d3-62e7ef51c0d2.html'],
+ ['Westhill band director to be honored at Syracuse Area Music Awards','NewsChannel 9, Tell Me Something Good','https://www.localsyr.com/community/tell-me-something-good/tell-me-something-good-westhill-band-director-to-be-honored-at-syracuse-area-music-awards/'],
+ ['Five Questions for Erin Althen','Syracuse University School of Education','https://soe.syr.edu/five-questions-erin-althen/'],
+ ['Five Music Education Alums Named Grammy Educator Award Quarter Finalists','Syracuse University School of Education, May 2025','https://soe.syr.edu/grammy-educator-award-quarter-finalists'],
+ ['Syracuse Area Music Awards Announce 2026 Hall of Fame Inductees','NYS Music, February 2026','https://nysmusic.com/2026/02/04/__trashed-5/'],
+ ['Colonie students perform at Area All-State Music Festival','Spotlight News, November 2024','https://spotlightnews.com/towns/schenectady-county/2024/11/29/colonie-students-perform-at-area-all-state-music-festival/']
+];
+document.getElementById('newslist').innerHTML=news.map(([t,s,u])=>`<li><a href="${esc(u)}">${esc(t)}</a><span>${esc(s)}</span></li>`).join('');
+
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('done').style.display='block';});
+}
+</script>
+</body>
+</html>
