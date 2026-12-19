@@ -181,22 +181,13 @@ footer{background:var(--green);color:#e6efeb;font-size:15px}
     <div>
       <h2>Book Erin</h2>
       <p>Erin is available for guest conducting, honor bands, clinics, keynotes and leadership or character education workshops for students and teachers.</p>
-      <p class="soft">Send a few details and Erin will reply about dates and fit. You can also email her at <a href="mailto:erinalthen@gmail.com">erinalthen@gmail.com</a>.</p>
+      <p class="soft">Send a few details and Erin will reply about dates and fit.</p>
     </div>
-    <form id="f" novalidate>
-      <div class="fr">
-        <label>Your name<input id="nm" name="name" autocomplete="name" required></label>
-        <label>Email<input id="em" name="email" type="email" autocomplete="email" required></label>
-      </div>
-      <div class="fr">
-        <label>Organization or school<input id="org" name="org" autocomplete="organization"></label>
-        <label>Type of event<select id="kind" name="kind"><option>Guest conducting or honor band</option><option>Clinic or conference session</option><option>Student leadership workshop</option><option>Teacher professional development</option><option>Something else</option></select></label>
-      </div>
-      <label>Dates and location<input id="when" name="when"></label>
-      <label>Tell Erin about it<textarea id="msg" name="msg"></textarea></label>
-      <div><button class="btn" type="submit">Write the email</button></div>
-      <p id="done" role="status">Your email app should open with your request to erinalthen@gmail.com filled in. Press Send there to reach Erin. If nothing opened, email erinalthen@gmail.com directly.</p>
-    </form>
+    <div class="card" style="background:var(--deep2)">
+      <h3>Request a booking</h3>
+      <p>The booking form asks for your event type, dates, location and audience. It takes about two minutes.</p>
+      <p style="margin-top:18px"><a class="btn" href="https://docs.google.com/forms/d/1-QOCgur5B4pc6hednBmG4kCtfrVoW7VxVg9CQCqYnAc/viewform" target="_blank" rel="noopener">Open the booking form</a></p>
+    </div>
   </div>
 </section>
 
@@ -279,8 +270,7 @@ const news=[
 ];
 document.getElementById('newslist').innerHTML=news.map(([t,s,u])=>`<li><a href="${esc(u)}">${esc(t)}</a><span>${esc(s)}</span></li>`).join('');
 
-const f=document.getElementById('f');
-f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();const body=['Name: '+g('nm'),'Email: '+g('em'),'Organization: '+g('org'),'Event: '+g('kind'),'Dates and location: '+g('when'),'',g('msg')].join('\n');const subj='Booking request: '+g('kind')+(g('org')?' ('+g('org')+')':'');location.href='mailto:erinalthen@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);document.getElementById('done').style.display='block';});
+
 }
 </script>
 </body>
